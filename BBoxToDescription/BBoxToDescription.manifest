@@ -1,0 +1,11 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "id": "BBoxToDescription",
+  "description": {
+    "": "Write component bounding-box dimensions to the Description field."
+  },
+  "runOnStartup": false,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
